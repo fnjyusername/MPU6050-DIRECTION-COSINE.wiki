@@ -49,6 +49,7 @@ CHECK:  12 = (0.625)2+(0.781)2+(0.000)2
 		
 ## EXAMPLE VECTOR WITHIN Z-Y PLANE:
 Say ax=0, ay=10, az=9
+
 R=√(0^2+10^2+9^2)= 13.454
 
 cos(θx)=0/13.454 = 0.000;   θx=acos(0.000)=90.000 ⁰
@@ -64,8 +65,8 @@ Say ax=0, ay=0, az=1 (az equal to gravitational force reads 16380 in acceleromet
 
 R=√(0^2+0^2-1^(2 ) )= 1.000
 
-cos(θx)=0/13.454 = 0.000;         then         θx=acos(0.000)=90.000 ⁰	
-cos(θy)=10/13.454= 0.000;         then         θy=acos(0.000)=90.000 ⁰
-cos(θz)=1.0/1.000= 1.000;         then         θz=acos(1.000)=00.000 ⁰
+cos(θx)=0/13.454 = 0.000; then θx=acos(0.000)=90.000 ⁰	
+cos(θy)=10/13.454= 0.000; then θy=acos(0.000)=90.000 ⁰
+cos(θz)=1.0/1.000= 1.000; then θz=acos(1.000)=00.000 ⁰
 
 CHECK:  12 = (0.000)2+(0.000)2+(1.000)2

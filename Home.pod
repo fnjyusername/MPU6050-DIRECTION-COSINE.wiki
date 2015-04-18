@@ -1,26 +1,32 @@
 RADIANS_TO_DEGREES = 57.2958; 
 # RAW ACCELLERATION VALUE AS VECTOR
 mpu.getMotion6(&ax, &ay, &az, &gx, &gy, &gz);
-Acc_x=ax; say 8 
-Acc_y=ax; say 10	
-Acc_z=ax; say 9
+
+Acc_x=ax; 
+
+Acc_y=ax;
+
+Acc_z=ax;
 
 # NORMALIZATION OF VECTOR:
 1 = R^2 = ax^2+ay^2+az^2
-cos(θx)=ax/R 		
-cos(θy)=ay/R 
-cos(θz)=az/R	
 
-θx=acos(ax/R)
-θy=acos(ay/R) 
-θz=acos(az/R) 
+cos(θx)=ax/R     then   θx=acos(ax/R)
+
+cos(θy)=ay/R     then   θy=acos(ay/R) 
+
+cos(θz)=az/R     then   θz=acos(az/R) 
+
+
 
 ## REAL 3D  TRAJECTECTORY EXAMPLE  BETWEEN X-Y-Z PLANE:	
 Say ax=8, ay=10, az=9	
 R=√(8^2+ 10^2 + 9^2)= 15.652
 
 cos(θx)=8/15.652 = 0.511;  θx=acos(0.511)=59.263 ⁰	
-cos(θy)=10/15.652= 0.639;  θy=acos(0.639)=50.291 ⁰	
+
+cos(θy)=10/15.652= 0.639;  θy=acos(0.639)=50.291 ⁰
+	
 cos(θz)=9/15.652 = 0.574;  θz=acos(0.574)=54.900 ⁰	 
 
 CHECK:  12 = (0.511)2+(0.639)2+(0.574)2

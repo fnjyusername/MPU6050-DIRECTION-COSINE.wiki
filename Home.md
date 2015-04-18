@@ -15,7 +15,7 @@ cos(θz)=az/R
 θy=acos(ay/R) 
 θz=acos(az/R) 
 
-****REAL 3D  TRAJECTECTORY EXAMPLE  BETWEEN X-Y-Z PLANE:****	
+## REAL 3D  TRAJECTECTORY EXAMPLE  BETWEEN X-Y-Z PLANE:	
 Say ax=8, ay=10, az=9	
 R=√(8^2+ 10^2 + 9^2)= 15.652
 
@@ -27,7 +27,7 @@ CHECK:  12 = (0.511)2+(0.639)2+(0.574)2
 
 
 
-EXAMPLE VECTOR WITHIN X-Y PLANE:
+## EXAMPLE VECTOR WITHIN X-Y PLANE:
 Say ax=8, ay=10, az=0
 R=√(8^2+10^2+ 0^2)= 12.806
 cos(θx)=8/12.806 = 0. 625;  θx=acos(0.625)=51.340 ⁰	
@@ -35,7 +35,7 @@ cos(θy)=10/12.806= 0.781;   θy=acos(0.781)=38.659 ⁰
 cos(θz)=0/12.806 = 0.000;   θz=acos(0.000)=90.000 ⁰	
 CHECK:  12 = (0.625)2+(0.781)2+(0.000)2
 		
-EXAMPLE VECTOR WITHIN Z-Y PLANE:
+## EXAMPLE VECTOR WITHIN Z-Y PLANE:
 Say ax=0, ay=10, az=9
 R=√(0^2+10^2+9^2)= 13.454
 cos(θx)=0/13.454 = 0.000;   θx=acos(0.000)=90.000 ⁰	
@@ -44,7 +44,7 @@ cos(θz)=9/13.454 = 0.669;   θz=acos(0.669)=48.013 ⁰
 	
 CHECK:  12 = (0.000)2+(0.743)2+(0.669)2
 		
-REAL EXAMPLE VECTOR SENSOR IN LEVELED UPRIGHT POSITION @ REST:
+## REAL EXAMPLE VECTOR SENSOR IN LEVELED UPRIGHT POSITION @ REST:
 Say ax=0, ay=0, az=1 (az equal to gravitational force reads 16380 in accelerometer)
 R=√(0^2+0^2-1^(2 ) )= 1.000
 cos(θx)=0/13.454 = 0.000;                  θx=acos(0.000)=90.000 ⁰	

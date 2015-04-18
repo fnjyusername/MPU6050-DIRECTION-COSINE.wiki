@@ -1,11 +1,12 @@
 RADIANS_TO_DEGREES = 57.2958; 
-RAW ACCELLERATION VALUE AS VECTOR
+# RAW ACCELLERATION VALUE AS VECTOR
 mpu.getMotion6(&ax, &ay, &az, &gx, &gy, &gz);
 Acc_x=ax; say 8 
 Acc_y=ax; say 10	
 Acc_z=ax; say 9
-NORMALIZATION OF VECTOR:
-1 = R2 = 〖ax〗^2+〖ay〗^2+〖az〗^2
+
+# NORMALIZATION OF VECTOR:
+1 = R^2 = ax^2+ay^2+az^2
 cos(θx)=ax/R 		
 cos(θy)=ay/R 
 cos(θz)=az/R	
